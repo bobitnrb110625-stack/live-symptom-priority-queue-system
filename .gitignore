@@ -1,0 +1,15 @@
+
+# Database backups
+*.sql
+*.sql.zip
+
+# Private database configuration
+includes/db.php
+
+# Local and temporary files
+*.log
+.DS_Store
+Thumbs.db
+# Private maintenance and testing scripts
+test_db.php
+migrate_passwords.php
